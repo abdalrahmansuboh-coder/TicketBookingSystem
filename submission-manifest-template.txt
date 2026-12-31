@@ -1,9 +1,9 @@
 Project: TicketBookingSystem
 Milestone: M2
-Students: [اكتب أسماء الطلاب كما هي في سجلات الجامعة]
-GitHub repository: [ضع الرابط الحقيقي أو اكتب Not created]
-Final commit hash: [ضع hash حقيقي أو اكتب Not available]
-Build/test command: mvn test
-Test status: [اكتب النتيجة بعد تشغيل الاختبارات فعلياً]
-Contribution declaration: [اكتب مساهمة كل عضو الحقيقية]
-AI declaration: AI assistance was used to help generate/review implementation and tests. [عدّل الوصف ليطابق الاستخدام الفعلي]
+Students: Ahmad Ibrahim Abdullah Suboh
+GitHub repository: Not created
+Final commit hash: 0c3dca5
+Build/test command: IntelliJ IDEA Maven Lifecycle -> test
+Test status: BUILD SUCCESS in IntelliJ IDEA. Individual test counts and results have not yet been recorded.
+Contribution declaration: Individual submission. The student configured the project, executed the Maven build, initialized the Git repository, and created the submission commit. AI assistance was used to generate and review implementation and test code.
+AI declaration: AI assistance was used to generate and review Java implementation, JUnit tests, project documentation, and submission preparation. The student configured the project, executed the build, and managed the Git repository.
